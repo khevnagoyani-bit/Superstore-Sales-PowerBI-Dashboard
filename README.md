@@ -1,11 +1,15 @@
-<p align="center"><img src="assets/banner.svg" alt="Superstore Sales Dashboard" width="100%"></p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a1650,100:8250C4&height=220&section=header&text=Superstore%20Sales%20Dashboard&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Superstore Sales Dashboard">
+</p>
 
 <p align="center">
-  <a href="https://www.microsoft.com/en-us/power-platform/products/power-bi"><img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8250C4&center=true&vCenter=true&width=600&lines=Power+BI+Practical+Report+1;Sales+%7C+Profit+%7C+Quantity+%7C+Discount;Interactive+Dashboard+by+Khevna+Goyani" alt="Typing animation">
+</p>
+
+<p align="center">
+  <a href="https://www.microsoft.com/en-us/power-platform/products/power-bi"><img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI"></a>
   <a href="https://learn.microsoft.com/en-us/power-query/"><img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge" alt="Power Query"></a>
   <a href="https://www.kaggle.com/datasets/vivek468/superstore-dataset-final"><img src="https://img.shields.io/badge/Kaggle_Dataset-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-  <a href="https://github.com/khevnagoyani-bit"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-  <!-- VIDEO LINK: replace PASTE_VIDEO_LINK_HERE -->
   <a href="PASTE_VIDEO_LINK_HERE"><img src="https://img.shields.io/badge/▶_Video_Explanation-FF0000?style=for-the-badge" alt="Video Explanation"></a>
 </p>
 
@@ -13,7 +17,10 @@
 An interactive Power BI report on the Sample Superstore dataset that explores sales, profit, quantity and discount by category, region, segment and time. Built as Practical Report 1 for Red & White Skill Education.
 
 ## 🔄 Workflow
-<p align="center"><img src="assets/workflow.svg" alt="CSV to Power Query to Data Model to Dashboard" width="100%"></p>
+```mermaid
+flowchart LR
+    A[📄 CSV Data] --> B[🧹 Power Query] --> C[🗂️ Data Model] --> D[📊 Dashboard]
+```
 
 ## 🛠️ Tools
 | Tool | Used for |
@@ -33,7 +40,7 @@ An interactive Power BI report on the Sample Superstore dataset that explores sa
 
 ## 📊 Report Pages
 ### Page 1: Overview
-KPI cards (Total Sales, Total Profit, Total Quantity, Average Discount), Region and Category slicers, Sales by Category and Profit by Region.
+KPI cards, Region and Category slicers, Sales by Category and Profit by Region.
 
 ![Overview](screenshots/page1.png)
 
@@ -61,3 +68,7 @@ Monthly sales chart and a detailed order table.
 ## 👩‍💻 Author
 **Khevna Goyani**, BCA and Data Science student  
 [GitHub](https://github.com/khevnagoyani-bit) · [LinkedIn](https://www.linkedin.com/in/khevnagoyani) · [Email](mailto:khevnagoyani@gmail.com)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8250C4,100:2a1650&height=100&section=footer" width="100%" alt="footer">
+</p>

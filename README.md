@@ -1,4 +1,4 @@
-# Superstore Sales Analysis Dashboard
+![Superstore Sales Analysis Dashboard](project-banner.gif)
 
 **Red & White Skill Education | Power BI | Practical Report 1 (PR-1)**
 
@@ -6,6 +6,25 @@
 
 ## Overview
 This Power BI report analyses the Sample Superstore data to show how sales, profit, quantity and discount vary across categories, sub-categories, regions, segments and months.
+
+## About the Project
+Every order in a store tells a small story: what was bought, where, by whom and whether it made money. This dashboard brings those stories together in three pages, moving from the big picture to individual orders.
+
+## What You Can Explore
+- Which product category brings in the most sales
+- Which region earns the most profit
+- The five strongest sub-categories by sales
+- How sales are shared between Consumer and Corporate customers
+- How sales differ from month to month
+
+## Key Measures
+
+| Measure | What it tells you |
+|---|---|
+| Total Sales | Revenue from the selected orders |
+| Total Profit | Earnings after costs |
+| Total Quantity | Number of units sold |
+| Average Discount | Typical discount given per order line |
 
 ## Dataset
 - **Name:** Sample Superstore Sales Dataset (CSV)
